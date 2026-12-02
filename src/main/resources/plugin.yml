@@ -1,0 +1,44 @@
+name: AnarkyCore
+version: 1.0.0
+main: com.anarkysmp.core.AnarkyCore
+api-version: '26.3'
+author: AnarkySMP
+description: Custom survival economy, shop, auction house and scoreboard for Anarky SMP.
+commands:
+  shop:
+    description: Opens the Anarky shop.
+    usage: /shop
+  sell:
+    description: Sells the item in your hand.
+    usage: /sell
+  ah:
+    description: Opens the auction house or lists the item in your hand.
+    usage: /ah [sell <price>]
+  balance:
+    aliases: [bal, money]
+    description: Checks your balance.
+    usage: /balance [player]
+  pay:
+    description: Pays another player.
+    usage: /pay <player> <amount>
+  tpa:
+    description: Sends a teleport request to a player.
+    usage: /tpa <player>
+  tpaccept:
+    description: Accepts the latest teleport request.
+    usage: /tpaccept
+  tpdeny:
+    description: Denies the latest teleport request.
+    usage: /tpdeny
+  setspawn:
+    description: Sets the server spawn.
+    permission: anarky.admin
+  spawn:
+    description: Teleports to server spawn.
+  anarkyadmin:
+    description: Opens the admin menu.
+    permission: anarky.admin
+permissions:
+  anarky.admin:
+    description: Allows AnarkyCore administration.
+    default: op
